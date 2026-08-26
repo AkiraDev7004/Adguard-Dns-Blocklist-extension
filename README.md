@@ -1,0 +1,1 @@
+# Adguard-Dns-Blocklist-extension
